@@ -1,0 +1,530 @@
+body{
+
+background-color: black;
+margin: 0px;
+padding: 0px;
+box-sizing: border-box;
+height: 100vh;
+display: grid;
+place-items: center;
+
+}
+
+.solarPanel{
+
+height: 900px;
+width: 900px;
+
+position: relative;
+
+}
+
+/*------sun---------*/
+
+.sun{
+
+
+    height: 100px;
+    width: 100px;
+    background-color: blueviolet;
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    bottom: 0px;
+    right: 0px;
+    margin: auto;
+    background-image: url(../images/sun-sun-flares.gif);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    border-radius: 50%;
+    animation: sunOwn 20s linear infinite;
+
+}
+@keyframes sunOwn {
+
+    100%{
+
+        transform: rotate(360deg);
+    }
+    
+}
+
+/*-------marcury------*/
+
+.marcury{
+
+
+    height: 100px;
+    width: 100px;
+   
+    position: absolute;
+    top: 0px;
+    bottom: 0px;
+    left: 0px;
+    right: 0px;
+    margin: auto;
+
+    animation: marcuryOrbit 5s linear infinite;
+}
+
+
+
+.marcury::after{
+
+    position: absolute;
+    content: '';
+    height: 10%;
+    width: 10%;
+  
+    background-image: url(../images/pngtree-beautiful-planet-mercury-png-image_14861433.png);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    animation: marcuryOrbit 5s linear infinite;
+}
+
+@keyframes marcuryOrbit {
+
+    100%{
+
+        transform: rotate(360deg);
+    }
+    
+}
+
+/*--------venus---------*/
+
+
+
+.venus{
+
+
+    height: 120px;
+    width: 120px;
+   
+    position: absolute;
+    top: 0px;
+    bottom: 0px;
+    left: 0px;
+    right: 0px;
+    margin: auto;
+
+    animation: venusOrbit 7s linear infinite;
+}
+
+
+
+.venus::before{
+
+    position: absolute;
+    content: '';
+    height: 10%;
+    width: 10%;
+  
+    background-image: url(../images/venus-planet-isolated-transparent-background-cutout-high-resolution-image-second-sun-known-its-thick-atmosphere-283892964.webp);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    object-fit: cover;
+    border-radius: 50%;
+    animation: venus 3s linear infinite;
+}
+
+@keyframes venusOrbit {
+
+    100%{
+
+        transform: rotate(360deg);
+    }
+    
+}
+
+@keyframes venus {
+
+    100%{
+
+        transform: rotate(360deg);
+    }
+    
+}
+
+/*--------earth---------*/
+
+
+
+.earth{
+
+
+    height: 180px;
+    width: 180px;
+ 
+    position: absolute;
+    top: 0px;
+    bottom: 0px;
+    left: 0px;
+    right: 0px;
+    margin: auto;
+
+    animation: earthOrbit 10s linear infinite;
+}
+
+
+
+.earth::before{
+
+    position: absolute;
+    content: '';
+    height: 10%;
+    width: 10%;
+  
+    background-image: url(../images/the-earth-1179205_1280.webp);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    object-fit: cover;
+    border-radius: 50%;
+    animation: earth 10s linear infinite;
+}
+
+@keyframes earthOrbit {
+
+    100%{
+
+        transform: rotate(360deg);
+    }
+    
+}
+
+@keyframes earth {
+
+    100%{
+
+        transform: rotate(360deg);
+    }
+    
+}
+
+.moon{
+
+
+    height: 40px;
+    width: 40px;
+   
+    position: relative;
+    top: -5px;
+   
+    left: -5px;
+   
+
+
+    animation: moon 5s linear infinite;
+}
+
+@keyframes moon {
+
+    100%{
+
+        transform: rotate(360deg);
+    }
+    
+}
+
+
+.moon::before{
+
+    position: absolute;
+    content: '';
+    height: 20%;
+    width: 20%;
+  
+    background-image: url(../images/download.jpeg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    object-fit: cover;
+    border-radius: 50%;
+    animation: moon 5s linear infinite;
+}
+
+
+/*--------mars---------*/
+
+
+
+.mars{
+
+
+    height: 230px;
+    width: 230px;
+  
+    position: absolute;
+    top: 0px;
+    bottom: 0px;
+    left: 0px;
+    right: 0px;
+    margin: auto;
+
+    animation: marsOrbit 9s linear infinite;
+}
+
+
+
+.mars::before{
+
+    position: absolute;
+    content: '';
+    height: 10%;
+    width: 10%;
+  
+    background-image: url(../images/download\ \(1\).jpeg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    object-fit: cover;
+    border-radius: 50%;
+    animation: mars 9s linear infinite;
+}
+
+@keyframes marsOrbit {
+
+    100%{
+
+        transform: rotate(360deg);
+    }
+    
+}
+
+@keyframes mars {
+
+    100%{
+
+        transform: rotate(360deg);
+    }
+    
+}
+
+
+/*--------jupiter---------*/
+
+
+
+.jupiter{
+
+
+    height: 380px;
+    width: 380px;
+ 
+    position: absolute;
+    top: 0px;
+    bottom: 0px;
+    left: 0px;
+    right: 0px;
+    margin: auto;
+
+    animation: jupiterOrbit 7s linear infinite;
+}
+
+
+
+.jupiter::before{
+
+    position: absolute;
+    content: '';
+    height: 10%;
+    width: 10%;
+  
+    background-image: url(../images/download\ \(2\).jpeg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    object-fit: cover;
+    border-radius: 50%;
+    animation: jupiter 7s linear infinite;
+}
+
+@keyframes jupiterOrbit {
+
+    100%{
+
+        transform: rotate(360deg);
+    }
+    
+}
+
+@keyframes jupiter {
+
+    100%{
+
+        transform: rotate(360deg);
+    }
+    
+}
+
+/*--------saturn---------*/
+
+
+
+.saturn{
+
+
+    height: 500px;
+    width: 500px;
+  
+    position: absolute;
+    top: 0px;
+    bottom: 0px;
+    left: 0px;
+    right: 0px;
+    margin: auto;
+
+    animation: saturnOrbit 6s linear infinite;
+}
+
+
+
+.saturn::before{
+
+    position: absolute;
+    content: '';
+    height: 10%;
+    width: 10%;
+  
+    background-image: url(../images/download\ \(3\).jpeg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    object-fit: cover;
+    border-radius: 50%;
+    animation: saturn 4s linear infinite;
+}
+
+@keyframes saturnOrbit {
+
+    100%{
+
+        transform: rotate(360deg);
+    }
+    
+}
+
+@keyframes saturn{
+
+    100%{
+
+        transform: rotate(360deg);
+    }
+    
+}
+
+/*--------ununes---------*/
+
+
+
+.unenus{
+
+
+    height: 570px;
+    width: 570px;
+  
+    position: absolute;
+    top: 0px;
+    bottom: 0px;
+    left: 0px;
+    right: 0px;
+    margin: auto;
+
+    animation: unenusOrbit 7s linear infinite;
+}
+
+
+
+.unenus::before{
+
+    position: absolute;
+    content: '';
+    height: 10%;
+    width: 10%;
+  
+    background-image: url(../images/download\ \(4\).jpeg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    object-fit: cover;
+    border-radius: 50%;
+    animation: unenus 3s linear infinite;
+}
+
+@keyframes unenusOrbit {
+
+    100%{
+
+        transform: rotate(360deg);
+    }
+    
+}
+
+@keyframes unenus {
+
+    100%{
+
+        transform: rotate(360deg);
+    }
+    
+}
+
+/*--------neptun---------*/
+
+
+
+.neptun{
+
+
+    height: 650px;
+    width: 650px;
+  
+    position: absolute;
+    top: 0px;
+    bottom: 0px;
+    left: 0px;
+    right: 0px;
+    margin: auto;
+
+    animation: neptunOrbit 11s linear infinite;
+}
+
+
+
+.neptun::before{
+
+    position: absolute;
+    content: '';
+    height: 10%;
+    width: 10%;
+  
+    background-image: url(../images/download\ \(5\).jpeg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    object-fit: cover;
+    border-radius: 50%;
+    animation: neptun 5s linear infinite;
+}
+
+@keyframes neptunOrbit {
+
+    100%{
+
+        transform: rotate(360deg);
+    }
+    
+}
+
+@keyframes neptun {
+
+    100%{
+
+        transform: rotate(360deg);
+    }
+    
+}
